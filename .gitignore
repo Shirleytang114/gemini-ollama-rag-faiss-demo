@@ -1,0 +1,14 @@
+# 忽略敏感資料 (密碼/金鑰)
+config.ini
+
+# 忽略虛擬環境資料夾與快取檔案
+.venv/
+venv/
+__pycache__/
+
+# 這是程式跑出來的向量資料庫 (Generated Artifacts)
+# 讓使用者自己跑 app.py 生成即可
+faiss_db/
+
+# Mac 系統產生的垃圾檔
+.DS_Store

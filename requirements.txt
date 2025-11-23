@@ -1,0 +1,10 @@
+langchain
+pandas
+sentence-transformers
+faiss-cpu
+ipykernel
+langchain_community
+langchain_huggingface
+langchain_experimental
+langchain_google_genai
+langchain_ollama
